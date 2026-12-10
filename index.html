@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#5b21b6" />
+  <meta name="description" content="Política de privacidad oficial de Clicker Evolution para Android, desarrollada por Clicker Evolution Studio." />
+  <title>Política de privacidad — Clicker Evolution</title>
+  <style>
+    :root {
+      --bg-page: #f8f6ff;
+      --bg-card: #ffffff;
+      --bg-soft: #f3efff;
+      --bg-callout: #faf7ff;
+      --purple-deep: #3b0764;
+      --purple-primary: #5b21b6;
+      --violet-accent: #7c3aed;
+      --violet-light: #ddd6fe;
+      --violet-border: #e5deff;
+      --text-main: #1f1b2e;
+      --text-muted: #524b69;
+      --warning-bg: #fffbeb;
+      --warning-border: #f59e0b;
+      --warning-text: #92400e;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-sm: 0 4px 20px rgba(91, 33, 182, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--purple-primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--violet-accent);
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--violet-accent);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    /* Encabezado */
+    .site-header {
+      background: linear-gradient(135deg, var(--purple-deep) 0%, var(--purple-primary) 55%, var(--violet-accent) 100%);
+      color: #ffffff;
+      padding: 2.5rem 1.25rem 3rem;
+      border-bottom: 4px solid var(--violet-light);
+    }
+
+    .header-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .brand-logo {
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(24, 6, 48, 0.25);
+    }
+
+    .brand-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      margin: 0;
+    }
+
+    .brand-sub {
+      margin: 0.1rem 0 0;
+      font-size: 0.88rem;
+      color: #ede9fe;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-size: clamp(1.85rem, 4vw, 2.65rem);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .meta-strip {
+      margin-top: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    .meta-item {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      color: #ffffff;
+    }
+
+    .meta-item strong {
+      font-weight: 600;
+      color: #ede9fe;
+    }
+
+    /* Contenedor principal */
+    .layout {
+      max-width: 1080px;
+      margin: -1.5rem auto 3rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    /* Índice de contenidos */
+    .toc-card {
+      background: var(--bg-card);
+      border: 1px solid var(--violet-border);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 1.25rem;
+    }
+
+    .toc-title {
+      margin: 0 0 0.85rem;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--purple-primary);
+      font-weight: 800;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .toc-list a {
+      display: block;
+      padding: 0.42rem 0.65rem;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .toc-list a:hover {
+      background-color: var(--bg-soft);
+      color: var(--purple-primary);
+    }
+
+    /* Documento legal */
+    .policy-card {
+      background: var(--bg-card);
+      border: 1px solid var(--violet-border);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.35rem, 3vw, 2.5rem);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .summary-banner {
+      background: var(--bg-soft);
+      border-left: 4px solid var(--violet-accent);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+      margin-bottom: 2rem;
+    }
+
+    .summary-banner p {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--text-main);
+    }
+
+    .policy-section {
+      padding-top: 1.65rem;
+      margin-top: 1.65rem;
+      border-top: 1px solid var(--violet-border);
+      scroll-margin-top: 1.5rem;
+    }
+
+    .policy-section:first-of-type {
+      padding-top: 0;
+      margin-top: 0;
+      border-top: none;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin: 0 0 0.85rem;
+      font-size: 1.28rem;
+      line-height: 1.35;
+      color: var(--purple-deep);
+      font-weight: 700;
+    }
+
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 0.45rem;
+      border-radius: 8px;
+      background: var(--bg-soft);
+      color: var(--purple-primary);
+      font-size: 0.88rem;
+      font-weight: 800;
+      border: 1px solid var(--violet-light);
+    }
+
+    h3 {
+      margin: 1.15rem 0 0.45rem;
+      font-size: 1.03rem;
+      color: var(--purple-primary);
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0 0 0.9rem;
+    }
+
+    ul {
+      margin: 0.4rem 0 1rem;
+      padding-left: 1.3rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    .grid-two {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+
+    .info-box {
+      background: var(--bg-callout);
+      border: 1px solid var(--violet-border);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.1rem;
+    }
+
+    .info-box h4 {
+      margin: 0 0 0.5rem;
+      font-size: 0.98rem;
+      color: var(--purple-primary);
+    }
+
+    .info-box ul {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+
+    .editable-field {
+      display: inline-block;
+      background: var(--warning-bg);
+      color: var(--warning-text);
+      border: 1px dashed var(--warning-border);
+      border-radius: 6px;
+      padding: 0.1rem 0.45rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .contact-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--violet-light);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.25rem;
+      margin-top: 0.75rem;
+    }
+
+    .contact-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .back-top {
+      display: inline-block;
+      margin-top: 1.5rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--purple-primary);
+    }
+
+    /* Pie de página */
+    .site-footer {
+      border-top: 1px solid var(--violet-border);
+      background: #ffffff;
+      color: var(--text-muted);
+      padding: 1.75rem 1.25rem;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .site-footer strong {
+      color: var(--purple-deep);
+    }
+
+    /* Adaptación a tablets y móviles */
+    @media (max-width: 880px) {
+      .layout {
+        grid-template-columns: 1fr;
+        margin-top: -1rem;
+      }
+
+      .toc-card {
+        position: static;
+      }
+
+      .toc-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.35rem;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .site-header {
+        padding: 1.75rem 1rem 2.25rem;
+      }
+
+      .layout {
+        padding: 0 0.85rem;
+        gap: 1.1rem;
+      }
+
+      .toc-list,
+      .grid-two {
+        grid-template-columns: 1fr;
+      }
+
+      .policy-card {
+        padding: 1.2rem 1rem;
+      }
+
+      .section-heading {
+        font-size: 1.14rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .site-header {
+        background: #5b21b6 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .toc-card,
+      .back-top {
+        display: none;
+      }
+      .layout {
+        display: block;
+        margin-top: 1rem;
+      }
+      .policy-card {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body id="inicio">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-row">
+        <div class="brand-logo" aria-hidden="true">
+          <!-- Logotipo representativo de Clicker Evolution -->
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="13" fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-width="2" />
+            <circle cx="16" cy="16" r="8" fill="#ddd6fe" />
+            <path d="M16 9.5L17.9 13.8L22.5 14.3L19 17.4L20 22L16 19.6L12 22L13 17.4L9.5 14.3L14.1 13.8L16 9.5Z" fill="#4c1d95" />
+          </svg>
+        </div>
+        <div>
+          <p class="brand-name">Clicker Evolution</p>
+          <p class="brand-sub">Desarrollado por Clicker Evolution Studio</p>
+        </div>
+      </div>
+
+      <h1 class="hero-title">Política de privacidad</h1>
+
+      <div class="meta-strip">
+        <span class="meta-item"><strong>Aplicación:</strong> Clicker Evolution</span>
+        <span class="meta-item"><strong>Plataforma:</strong> Android</span>
+        <span class="meta-item"><strong>Versión:</strong> 1.0.0</span>
+        <span class="meta-item">
+          <strong>Última actualización:</strong>
+          <!-- EDITA AQUÍ LA FECHA ANTES DE PUBLICAR -->
+          <time datetime="2026-12-09">9 de diciembre de 2026</time>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="toc-card" aria-label="Índice de contenidos">
+      <h2 class="toc-title">Índice de contenidos</h2>
+      <nav>
+        <ol class="toc-list">
+          <li><a href="#seccion-1">1. Introducción y alcance</a></li>
+          <li><a href="#seccion-2">2. Información que se recopila</a></li>
+          <li><a href="#seccion-3">3. Uso de la autenticación de Google</a></li>
+          <li><a href="#seccion-4">4. Funcionamiento del modo invitado</a></li>
+          <li><a href="#seccion-5">5. Almacenamiento de partidas en Firebase</a></li>
+          <li><a href="#seccion-6">6. Proveedores externos y sus políticas</a></li>
+          <li><a href="#seccion-7">7. Seguridad y conservación de datos</a></li>
+          <li><a href="#seccion-8">8. Derechos y eliminación de datos</a></li>
+          <li><a href="#seccion-9">9. Privacidad de menores</a></li>
+          <li><a href="#seccion-10">10. Cambios en la política</a></li>
+          <li><a href="#seccion-11">11. Información de contacto</a></li>
+        </ol>
+      </nav>
+    </aside>
+
+    <main class="policy-card">
+      <div class="summary-banner">
+        <p>
+          <strong>Resumen claro:</strong> Clicker Evolution únicamente utiliza servicios de autenticación y guardado de partida en la nube mediante Firebase (Google y modo invitado anónimo con Cloud Firestore). No muestra anuncios ni incluye herramientas de analítica, seguimiento publicitario ni reporte de fallos.
+        </p>
+      </div>
+
+      <section id="seccion-1" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">1</span>
+          <span>Introducción y alcance</span>
+        </h2>
+        <p>
+          La presente Política de privacidad describe cómo <strong>Clicker Evolution Studio</strong> («el Desarrollador») trata la información asociada al uso del videojuego <strong>Clicker Evolution</strong> (versión <strong>1.0.0</strong>) para dispositivos <strong>Android</strong>.
+        </p>
+        <p>
+          Al descargar, instalar o utilizar la aplicación, aceptas las prácticas descritas en este documento. Esta política aplica exclusivamente a la aplicación móvil Clicker Evolution y a los servicios técnicos estrictamente necesarios para autenticar al jugador y guardar su progreso.
+        </p>
+      </section>
+
+      <section id="seccion-2" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">2</span>
+          <span>Información que se recopila</span>
+        </h2>
+        <p>
+          Clicker Evolution aplica el principio de minimización de datos: solo se procesa la información indispensable para identificar la sesión del jugador y conservar su progreso en el juego.
+        </p>
+
+        <div class="grid-two">
+          <div class="info-box">
+            <h4>Datos tratados por la aplicación</h4>
+            <ul>
+              <li>Identificador técnico de usuario asignado por Firebase Authentication (UID).</li>
+              <li>Datos básicos de perfil de Google (solo si eliges iniciar sesión con Google): nombre visible, dirección de correo electrónico verificada y URL de la imagen de perfil.</li>
+              <li>Datos de progreso del juego guardados en Cloud Firestore (monedas, mejoras, generadores, etapa de evolución, nivel, puntos de prestigio y estadísticas de partida).</li>
+            </ul>
+          </div>
+
+          <div class="info-box">
+            <h4>Servicios NO utilizados</h4>
+            <ul>
+              <li>No utiliza Google Analytics.</li>
+              <li>No utiliza Google AdMob.</li>
+              <li>No utiliza Firebase Crashlytics.</li>
+              <li>No muestra publicidad de terceros.</li>
+              <li>No realiza seguimiento publicitario ni perfilado comercial.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="seccion-3" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">3</span>
+          <span>Uso de la autenticación de Google</span>
+        </h2>
+        <p>
+          La aplicación ofrece la opción de iniciar sesión mediante <strong>Google</strong> a través de <strong>Firebase Authentication</strong>. Esta función es voluntaria y tiene como única finalidad vincular tu partida a una cuenta personal para proteger y sincronizar tu progreso.
+        </p>
+        <ul>
+          <li>Solo se solicitan las credenciales básicas de autenticación proporcionadas por Google.</li>
+          <li>Tu dirección de correo electrónico y nombre visible se utilizan únicamente para gestionar tu sesión dentro de la aplicación.</li>
+          <li>Clicker Evolution Studio no vende, alquila ni cede tu cuenta o dirección de correo electrónico a terceros con fines comerciales o publicitarios.</li>
+        </ul>
+      </section>
+
+      <section id="seccion-4" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">4</span>
+          <span>Funcionamiento del modo invitado</span>
+        </h2>
+        <p>
+          Si prefieres jugar sin vincular una cuenta de Google, Clicker Evolution permite acceder mediante el <strong>modo invitado a través de autenticación anónima de Firebase Authentication</strong>.
+        </p>
+        <ul>
+          <li>El sistema genera un identificador técnico anónimo temporal sin requerir nombre, correo electrónico ni contraseña.</li>
+          <li>Este identificador permite asociar y guardar el progreso de tu partida mientras utilizas la sesión de invitado en tu dispositivo.</li>
+          <li>Ten en cuenta que, si desinstalas la aplicación, borras los datos de la app o cambias de dispositivo sin haber vinculado una cuenta de Google, es posible que no puedas recuperar el acceso a la sesión anónima anterior.</li>
+        </ul>
+      </section>
+
+      <section id="seccion-5" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">5</span>
+          <span>Almacenamiento de partidas en Firebase</span>
+        </h2>
+        <p>
+          El progreso de tu partida se almacena y sincroniza mediante <strong>Cloud Firestore</strong>, un servicio de base de datos en la nube proporcionado por Google Firebase.
+        </p>
+        <ul>
+          <li>Cada jugador dispone de un registro asociado exclusivamente a su identificador único de Firebase (UID).</li>
+          <li>La información almacenada corresponde únicamente al estado técnico del juego (recursos obtenidos, mejoras adquiridas, generadores, etapa evolutiva, prestigio y marcas temporales de guardado).</li>
+          <li>Los datos se utilizan exclusivamente para cargar, actualizar y conservar tu avance cuando abres o reanudas el juego.</li>
+        </ul>
+      </section>
+
+      <section id="seccion-6" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">6</span>
+          <span>Proveedores externos y sus políticas de privacidad</span>
+        </h2>
+        <p>
+          Para ofrecer el inicio de sesión y el almacenamiento en la nube, Clicker Evolution utiliza servicios de infraestructura de Google (<strong>Firebase Authentication</strong>, <strong>Inicio de sesión con Google</strong> y <strong>Cloud Firestore</strong>).
+        </p>
+        <p>
+          El tratamiento técnico que Google realiza sobre la infraestructura de estos servicios se rige por su propia política de privacidad, que puedes consultar en:
+        </p>
+        <p>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        </p>
+        <p>
+          No se integran redes publicitarias, SDKs de analítica ni servicios de rastreo externos adicionales.
+        </p>
+      </section>
+
+      <section id="seccion-7" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">7</span>
+          <span>Seguridad y conservación de datos</span>
+        </h2>
+        <p>
+          Clicker Evolution Studio adopta medidas técnicas razonables para proteger los datos de partida:
+        </p>
+        <ul>
+          <li>Las comunicaciones entre la aplicación y los servidores de Firebase se realizan mediante conexiones cifradas (HTTPS/TLS).</li>
+          <li>El acceso a los documentos almacenados en Cloud Firestore está restringido mediante reglas de seguridad para que cada usuario autenticado solo pueda leer y modificar su propio guardado.</li>
+          <li>Los datos de la partida se conservan mientras mantengas activa tu cuenta o sesión, o hasta que solicites su eliminación conforme a la sección siguiente.</li>
+        </ul>
+      </section>
+
+      <section id="seccion-8" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">8</span>
+          <span>Derechos de los usuarios y solicitudes de eliminación de datos</span>
+        </h2>
+        <p>
+          Como usuario, tienes derecho a conocer qué información se guarda sobre tu partida, solicitar la corrección de datos inexactos o pedir la eliminación de tu cuenta y de tu progreso almacenado en Firebase.
+        </p>
+        <h3>Cómo solicitar la eliminación de tus datos</h3>
+        <p>
+          Para solicitar el borrado definitivo de tu registro de autenticación y de los datos de tu partida guardados en Cloud Firestore, envía una solicitud al responsable del tratamiento indicando que se trata de <strong>Clicker Evolution</strong> y la dirección de correo de Google utilizada (si aplica) o tu identificador de usuario:
+        </p>
+        <p>
+          Correo de solicitudes: <span class="editable-field">j66431377@gmail.com</span>
+        </p>
+        <p>
+          Asimismo, puedes eliminar los datos locales almacenados en tu dispositivo Android desde <em>Ajustes &gt; Aplicaciones &gt; Clicker Evolution &gt; Almacenamiento</em> y revocar el acceso de la aplicación desde la configuración de seguridad de tu cuenta de Google.
+        </p>
+      </section>
+
+      <section id="seccion-9" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">9</span>
+          <span>Privacidad de menores</span>
+        </h2>
+        <p>
+          Clicker Evolution no recopila intencionadamente datos personales de menores con fines comerciales ni utiliza publicidad personalizada o seguimiento comportamental.
+        </p>
+        <p>
+          Si eres padre, madre o tutor legal y consideras que un menor bajo tu responsabilidad ha iniciado sesión con una cuenta personal sin tu consentimiento, puedes contactar a través del medio indicado en la sección de contacto para solicitar la eliminación inmediata de la cuenta y de los datos asociados en Firebase.
+        </p>
+      </section>
+
+      <section id="seccion-10" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">10</span>
+          <span>Cambios en la política</span>
+        </h2>
+        <p>
+          Clicker Evolution Studio podrá actualizar esta Política de privacidad cuando se incorporen mejoras técnicas, cambios normativos o nuevas funcionalidades en futuras versiones de la aplicación.
+        </p>
+        <p>
+          Cualquier modificación se publicará en esta misma página reflejando la nueva fecha de «Última actualización» en la parte superior del documento. Se recomienda revisar esta página periódicamente.
+        </p>
+      </section>
+
+      <section id="seccion-11" class="policy-section">
+        <h2 class="section-heading">
+          <span class="section-number">11</span>
+          <span>Información de contacto</span>
+        </h2>
+        <p>
+          Si tienes preguntas, comentarios o solicitudes relacionadas con esta Política de privacidad o con el tratamiento de tus datos en Clicker Evolution, puedes comunicarte con el desarrollador:
+        </p>
+        <div class="contact-card">
+          <p><strong>Responsable / Desarrollador:</strong> Clicker Evolution Studio</p>
+          <p><strong>Aplicación:</strong> Clicker Evolution (Android, v1.0.0)</p>
+          <p>
+            <strong>Correo electrónico de contacto:</strong>
+            <!-- EDITA AQUÍ EL CORREO ANTES DE PUBLICAR -->
+            <span class="editable-field">j66431377@gmail.com</span>
+          </p>
+        </div>
+
+        <a class="back-top" href="#inicio">&uarr; Volver arriba</a>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p><strong>Clicker Evolution Studio</strong> &middot; Política de privacidad de Clicker Evolution (Android v1.0.0)</p>
+  </footer>
+</body>
+</html>
